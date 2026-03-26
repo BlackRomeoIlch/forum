@@ -1,0 +1,253 @@
+/* =============================================================
+   Forum module – Bootstrap 5 overrides + automatic dark/light
+   Dark theme is detected via forum-theme.js → [data-forum-dark]
+   on <html>. No layout changes required.
+   ============================================================= */
+
+legend .forum.fa {
+    font-size: initial;
+}
+
+/* ---- Layout shell ---- */
+#forum {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+}
+
+/* ---- Dark theme overrides (only when [data-forum-dark] is set) ---- */
+
+[data-forum-dark] #forum {
+    color: rgba(255, 255, 255, 0.87);
+}
+
+[data-forum-dark] #forum .card,
+[data-forum-dark] #forum .card-header,
+[data-forum-dark] #forum .card-body,
+[data-forum-dark] #forum .card-footer,
+[data-forum-dark] #forum .list-group-item,
+[data-forum-dark] #forum .posts-head,
+[data-forum-dark] #forum small,
+[data-forum-dark] #forum .small {
+    color: inherit;
+}
+
+[data-forum-dark] #forum .card {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .card-header {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .card-body,
+[data-forum-dark] #forum .card-footer,
+[data-forum-dark] #forum .posts-head,
+[data-forum-dark] #forum .ilch-head {
+    background-color: transparent !important;
+}
+
+[data-forum-dark] #forum .card-footer {
+    border-top-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .list-group-item {
+    background-color: transparent !important;
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .border-bottom {
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .text-body {
+    color: inherit !important;
+}
+
+[data-forum-dark] #forum .text-muted,
+[data-forum-dark] #forum .small.text-muted,
+[data-forum-dark] #forum small.text-muted {
+    color: rgba(255, 255, 255, 0.55) !important;
+}
+
+[data-forum-dark] #forum a.fw-bold,
+[data-forum-dark] #forum .fw-bold a {
+    color: #a0c0ff !important;
+}
+
+[data-forum-dark] #forum a {
+    color: #7b9cde;
+}
+
+[data-forum-dark] #forum a:hover {
+    color: #a0bbff;
+}
+
+[data-forum-dark] #forum .btn-outline-secondary {
+    color: rgba(255, 255, 255, 0.75);
+    border-color: rgba(255, 255, 255, 0.30);
+}
+
+[data-forum-dark] #forum .btn-outline-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.50);
+}
+
+[data-forum-dark] #forum input[type="text"],
+[data-forum-dark] #forum .form-control {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: inherit;
+    border-color: rgba(255, 255, 255, 0.20);
+}
+
+[data-forum-dark] #forum input[type="text"]::placeholder,
+[data-forum-dark] #forum .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.40);
+}
+
+[data-forum-dark] #forum .list-unstyled .border-bottom {
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+[data-forum-dark] #forum .d-flex.gap-3.mt-3.small {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* ---- Forum / topic list items ---- */
+#forum .forum-item:last-child {
+    border-bottom: 0 !important;
+}
+
+.topic-status-icon {
+    width: 24px;
+    text-align: center;
+}
+
+/* ---- Post cards ---- */
+#forum .post .card-header {
+    font-size: .9rem;
+}
+
+#forum .post .card-body {
+    font-size: .95rem;
+}
+
+/* ---- Reported posts ---- */
+.reported {
+    border-left: 3px solid #e74c3c !important;
+}
+
+/* ---- Topic title bar ---- */
+#forum .posts-head {
+    margin-top: 10px;
+    padding: 15px 12px;
+}
+
+/* ---- Topic actions toolbar ---- */
+#forum .topic-actions {
+    margin-bottom: 10px;
+    min-height: 35px;
+    overflow: hidden;
+}
+
+#forum .topic-actions form {
+    display: inline-block;
+}
+
+/* ---- Pagination ---- */
+#forum .pagination > li > a,
+#forum .pagination > li > span {
+    padding: 2px 5px;
+}
+
+/* ---- CKEditor rendered prose content ---- */
+.ck-content p {
+    margin-bottom: .75rem;
+}
+
+.ck-content blockquote {
+    border-left: 4px solid var(--bs-border-color);
+    padding-left: 1rem;
+    color: var(--bs-secondary-color);
+}
+
+.ck-content pre {
+    background: var(--bs-light);
+    padding: .75rem 1rem;
+    border-radius: .375rem;
+    overflow-x: auto;
+}
+
+/* ---- CKEditor dark theme overrides ---- */
+[data-forum-dark] #forum .ck-content {
+    color: rgba(255, 255, 255, 0.87);
+}
+
+[data-forum-dark] #forum .ck-content blockquote {
+    border-left-color: rgba(255, 255, 255, 0.20);
+    color: rgba(255, 255, 255, 0.55);
+}
+
+[data-forum-dark] #forum .ck-content pre {
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.87);
+}
+
+[data-forum-dark] #forum .ck-content table td,
+[data-forum-dark] #forum .ck-content table th {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+[data-forum-dark] #forum .ck-content a {
+    color: #7b9cde;
+}
+
+.ck-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.ck-content table {
+    width: 100%;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+}
+
+.ck-content table td,
+.ck-content table th {
+    border: 1px solid var(--bs-border-color);
+    padding: .375rem .75rem;
+}
+
+/* ---- Post author sidebar – hide on xs ---- */
+@media (max-width: 767.98px) {
+    #forum .post .card-body > .d-none.d-md-block {
+        display: none !important;
+    }
+}
+
+/* ---- Remembered-posts widget ---- */
+#rememberedPosts .icon_width {
+    width: 15px;
+}
+
+#rememberedPosts .table {
+    border: 1px solid var(--bs-border-color);
+}
+
+#editRememberedPost {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    direction: ltr;
+    overflow-x: hidden;
+}
+
+/* ---- Utility ---- */
+.min-width-0 {
+    min-width: 0;
+}
